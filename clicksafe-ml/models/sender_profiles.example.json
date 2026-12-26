@@ -1,0 +1,28 @@
+{
+ "codewizard@approject.com": {
+  "email_count": 31,
+  "avg_word_count": 166.48387096774192,
+  "std_word_count": 118.22770994081488,
+  "avg_subject_len": 48.54838709677419,
+  "std_subject_len": 10.10886973463542,
+  "avg_urgency": 0.1635483870967742,
+  "std_urgency": 0.07981430060236802,
+  "avg_ai_likeness": 0.4158572283870968,
+  "std_ai_likeness": 0.0539691359199892,
+  "avg_word_len": 5.465947223620954,
+  "std_word_len": 0.6240592084651452
+ },
+ "hoauf@python.org": {
+  "email_count": 295,
+  "avg_word_count": 262.77966101694915,
+  "std_word_count": 268.45284032037205,
+  "avg_subject_len": 54.54237288135593,
+  "std_subject_len": 20.325181287021337,
+  "avg_urgency": 0.17840677966101692,
+  "std_urgency": 0.07899348088233021,
+  "avg_ai_likeness": 0.24122957401016948,
+  "std_ai_likeness": 0.0914187659051668,
+  "avg_word_len": 5.961675837963168,
+  "std_word_len": 1.1262605067943856
+ }
+}

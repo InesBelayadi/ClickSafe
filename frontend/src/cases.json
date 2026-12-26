@@ -1,0 +1,287 @@
+[
+ {
+  "name": "PayPal alert",
+  "sample": 0,
+  "risk_score": 97,
+  "raw_probability": 0.998794,
+  "threshold": 0.75,
+  "prediction": "PHISH",
+  "risk_level": "high",
+  "features": {
+   "urgency_score": 0.17,
+   "replyto_mismatch": 1,
+   "body_word_count": 39,
+   "subject_len": 44,
+   "body_len": 296,
+   "avg_word_len": 6.512820512820513,
+   "has_url": 1,
+   "ai_likeness_score": 0.29751258954465715,
+   "url_count": 1,
+   "has_ip_url": 0,
+   "suspicious_tld": 1,
+   "max_subdomains": 1,
+   "has_at_in_url": 0,
+   "max_url_entropy": 4.368,
+   "domain_mismatch": 0,
+   "has_https": 0,
+   "url_has_numbers": 0
+  },
+  "top_shap": [
+   {
+    "feature": "text_meaning",
+    "label": "Wording and topic",
+    "value": 6.5784,
+    "direction": "phishing",
+    "reason": "the wording and topic resemble phishing emails in the training data"
+   },
+   {
+    "feature": "max_url_entropy",
+    "label": "Randomness of links",
+    "value": -1.2479,
+    "direction": "legitimate",
+    "reason": "its links do not look randomly generated"
+   },
+   {
+    "feature": "has_url",
+    "label": "Contains links",
+    "value": 0.8222,
+    "direction": "phishing",
+    "reason": "it contains links"
+   },
+   {
+    "feature": "body_word_count",
+    "label": "Word count",
+    "value": 0.4259,
+    "direction": "phishing",
+    "reason": "its length is typical of phishing (39 words)"
+   },
+   {
+    "feature": "max_subdomains",
+    "label": "Depth of link address",
+    "value": 0.3313,
+    "direction": "phishing",
+    "reason": "its links look unusual in structure"
+   },
+   {
+    "feature": "body_len",
+    "label": "Email length",
+    "value": 0.1943,
+    "direction": "phishing",
+    "reason": "its body size is closer to phishing (296 characters)"
+   },
+   {
+    "feature": "subject_len",
+    "label": "Subject length",
+    "value": -0.0877,
+    "direction": "legitimate",
+    "reason": "its subject length is closer to normal mail (44 characters)"
+   },
+   {
+    "feature": "urgency_score",
+    "label": "Urgency pattern",
+    "value": -0.082,
+    "direction": "legitimate",
+    "reason": "the model's urgency measure had little effect"
+   }
+  ],
+  "warnings": [
+   "Replies would go to a different domain than the sender's.",
+   "It uses pressure wording: \"urgent\", \"unusual activity\", \"immediately\".",
+   "A link uses an ending often abused by scammers."
+  ],
+  "sections": {
+   "summary": "Classified as phishing: 97/100, at or above the 75/100 threshold.",
+   "prosecution": "What raised the score: the wording and topic resemble phishing emails in the training data; it contains links; its length is typical of phishing (39 words). Also check: Replies would go to a different domain than the sender's. It uses pressure wording: \"urgent\", \"unusual activity\", \"immediately\". A link uses an ending often abused by scammers.",
+   "defense": "What lowered the score: its links do not look randomly generated; its subject length is closer to normal mail (44 characters).",
+   "verdict": "Treat as malicious. Do not click links, open attachments or reply. Report it."
+  }
+ },
+ {
+  "name": "Vendor portal",
+  "sample": 2,
+  "risk_score": 39,
+  "raw_probability": 0.390122,
+  "threshold": 0.75,
+  "prediction": "LEGIT",
+  "risk_level": "medium",
+  "features": {
+   "urgency_score": 0.17,
+   "replyto_mismatch": 0,
+   "body_word_count": 30,
+   "subject_len": 34,
+   "body_len": 225,
+   "avg_word_len": 6.433333333333334,
+   "has_url": 1,
+   "ai_likeness_score": 0.32414260487157015,
+   "url_count": 1,
+   "has_ip_url": 0,
+   "suspicious_tld": 0,
+   "max_subdomains": 1,
+   "has_at_in_url": 0,
+   "max_url_entropy": 4.209,
+   "domain_mismatch": 1,
+   "has_https": 0,
+   "url_has_numbers": 0
+  },
+  "top_shap": [
+   {
+    "feature": "text_meaning",
+    "label": "Wording and topic",
+    "value": -1.3085,
+    "direction": "legitimate",
+    "reason": "the wording and topic resemble legitimate emails in the training data"
+   },
+   {
+    "feature": "has_url",
+    "label": "Contains links",
+    "value": 0.8628,
+    "direction": "phishing",
+    "reason": "it contains links"
+   },
+   {
+    "feature": "max_url_entropy",
+    "label": "Randomness of links",
+    "value": -0.8221,
+    "direction": "legitimate",
+    "reason": "its links do not look randomly generated"
+   },
+   {
+    "feature": "body_word_count",
+    "label": "Word count",
+    "value": 0.4672,
+    "direction": "phishing",
+    "reason": "its length is typical of phishing (30 words)"
+   },
+   {
+    "feature": "body_len",
+    "label": "Email length",
+    "value": 0.4559,
+    "direction": "phishing",
+    "reason": "its body size is closer to phishing (225 characters)"
+   },
+   {
+    "feature": "max_subdomains",
+    "label": "Depth of link address",
+    "value": 0.2351,
+    "direction": "phishing",
+    "reason": "its links look unusual in structure"
+   },
+   {
+    "feature": "urgency_score",
+    "label": "Urgency pattern",
+    "value": -0.1283,
+    "direction": "legitimate",
+    "reason": "the model's urgency measure had little effect"
+   },
+   {
+    "feature": "avg_word_len",
+    "label": "Average word length",
+    "value": 0.0874,
+    "direction": "phishing",
+    "reason": "its average word length is unusual (6.4 characters, links included)"
+   }
+  ],
+  "warnings": [
+   "A link mentions a brand or login word that is not its real domain."
+  ],
+  "sections": {
+   "summary": "Classified as legitimate: 39/100, below the 75/100 threshold.",
+   "prosecution": "What raised the score: it contains links; its length is typical of phishing (30 words); its body size is closer to phishing (225 characters). Also check: A link mentions a brand or login word that is not its real domain.",
+   "defense": "What lowered the score: the wording and topic resemble legitimate emails in the training data; its links do not look randomly generated.",
+   "verdict": "Not classified as phishing, but be careful: check the sender before acting."
+  }
+ },
+ {
+  "name": "Meeting notes",
+  "sample": 3,
+  "risk_score": 0,
+  "raw_probability": 0.000139,
+  "threshold": 0.75,
+  "prediction": "LEGIT",
+  "risk_level": "low",
+  "features": {
+   "urgency_score": 0.17,
+   "replyto_mismatch": 0,
+   "body_word_count": 76,
+   "subject_len": 42,
+   "body_len": 427,
+   "avg_word_len": 4.578947368421052,
+   "has_url": 0,
+   "ai_likeness_score": 0.38015916407607425,
+   "url_count": 0,
+   "has_ip_url": 0,
+   "suspicious_tld": 0,
+   "max_subdomains": 0,
+   "has_at_in_url": 0,
+   "max_url_entropy": 0,
+   "domain_mismatch": 0,
+   "has_https": 0,
+   "url_has_numbers": 0
+  },
+  "top_shap": [
+   {
+    "feature": "text_meaning",
+    "label": "Wording and topic",
+    "value": -8.5134,
+    "direction": "legitimate",
+    "reason": "the wording and topic resemble legitimate emails in the training data"
+   },
+   {
+    "feature": "has_url",
+    "label": "Contains links",
+    "value": -0.271,
+    "direction": "legitimate",
+    "reason": "it contains no links"
+   },
+   {
+    "feature": "max_url_entropy",
+    "label": "Randomness of links",
+    "value": 0.2536,
+    "direction": "phishing",
+    "reason": "it has no link to examine"
+   },
+   {
+    "feature": "subject_len",
+    "label": "Subject length",
+    "value": -0.2336,
+    "direction": "legitimate",
+    "reason": "its subject length is closer to normal mail (42 characters)"
+   },
+   {
+    "feature": "max_subdomains",
+    "label": "Depth of link address",
+    "value": 0.1593,
+    "direction": "phishing",
+    "reason": "it has no link address"
+   },
+   {
+    "feature": "body_word_count",
+    "label": "Word count",
+    "value": -0.1221,
+    "direction": "legitimate",
+    "reason": "its length is typical of normal mail (76 words)"
+   },
+   {
+    "feature": "avg_word_len",
+    "label": "Average word length",
+    "value": -0.1049,
+    "direction": "legitimate",
+    "reason": "its average word length is ordinary (4.6 characters, links included)"
+   },
+   {
+    "feature": "body_len",
+    "label": "Email length",
+    "value": 0.0859,
+    "direction": "phishing",
+    "reason": "its body size is closer to phishing (427 characters)"
+   }
+  ],
+  "warnings": [],
+  "sections": {
+   "summary": "Classified as legitimate: 0/100, below the 75/100 threshold.",
+   "prosecution": "What raised the score: it has no link to examine; it has no link address; its body size is closer to phishing (427 characters).",
+   "defense": "What lowered the score: the wording and topic resemble legitimate emails in the training data; it contains no links; its subject length is closer to normal mail (42 characters).",
+   "verdict": "No action needed. Still confirm unexpected requests through another channel."
+  }
+ }
+]

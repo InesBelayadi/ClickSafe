@@ -1,0 +1,15 @@
+**/*.pkl
+**/*.npy
+**/*.csv
+**/credentials.json
+**/token.pickle
+**/tokens
+**/.env
+!clicksafe-ml/models/xgb_model.pkl
+!clicksafe-ml/models/threshold.pkl
+!clicksafe-ml/data/mean_embedding.npy
+!clicksafe-ml/data/sender_history.example.csv
+**/*.db
+notebooks
+**/node_modules
+frontend/dist

@@ -1,0 +1,328 @@
+address,subject,label,probability
+codewizard@approject.com,You got new message!,phish,0.9988
+codewizard@approject.com,Your account untrusted authorization,phish,0.9999
+codewizard@approject.com,You Have (1) Urgent Message From USAA Bank. Action Required !,phish,1.0
+codewizard@approject.com,Your Checking/Savings Account Special Notice,phish,0.9998
+codewizard@approject.com,Your Checking/Savings Account Untrusted Authorization,phish,0.9997
+codewizard@approject.com,PLEASE CONFIRM THE URGENT TRANSFER YOU MADE,phish,0.9999
+codewizard@approject.com,Your USAA Checking/Savings Account Urgent  Profile Update,phish,0.9999
+codewizard@approject.com,Your checking account needs urgent review,phish,0.9999
+codewizard@approject.com,Your Account Logon Reminder,phish,0.9995
+codewizard@approject.com,Your USAA Checking/Savings Account Confidential Alert,phish,0.9917
+codewizard@approject.com,Your  360 Checking/Savings Account Urgent Profile Update,phish,0.9998
+codewizard@approject.com,Your online login has been compromised,phish,0.9939
+codewizard@approject.com,Your Checking/Savings Account Suspicious Activities,phish,0.9996
+codewizard@approject.com,Your Checking/Savings Account Special Notice,phish,0.9993
+codewizard@approject.com,Your USAA Checking/Savings Account Urgent Preference Update,phish,0.9885
+codewizard@approject.com,URGENT SECURITY CHECK FAILURE,phish,0.9999
+codewizard@approject.com,Your USAA Checking/Savings Account Banking Bill,phish,0.9951
+codewizard@approject.com,Your login access has been compromised,phish,0.9996
+codewizard@approject.com,Your Checking/Savings Account Untrusted Authorization,phish,0.9967
+codewizard@approject.com,Your Checking/Savings Account Reward Bonus,phish,0.9996
+codewizard@approject.com,Your USAA Checking/Savings Account Urgent Security Update,phish,0.9986
+codewizard@approject.com,Your USAA Checking/Savings Account Suspicious Activities,phish,0.9973
+codewizard@approject.com,Your USAA Checking/Savings Account Urgent  Profile Update,phish,0.9998
+codewizard@approject.com,Your USAA Checking/Savings Account Urgent Protection Alert,phish,0.9999
+codewizard@approject.com,Your USAA Checking/Savings Account Security Preference Update,phish,0.9998
+codewizard@approject.com,Your Checking/Savings Account Untrusted Authorization,phish,0.9998
+codewizard@approject.com,Your Account Urgent Document Is Ready,phish,1.0
+codewizard@approject.com,Your USAA Checking/Savings Account Urgent Alert,phish,0.9942
+codewizard@approject.com,Your USAA Checking/Savings Account Verification Notice,phish,0.9945
+codewizard@approject.com,Your USAA Checking/Savings Account Urgent Profile Update,phish,0.9933
+codewizard@approject.com,Your USAA Checking/Savings Account Suspicious Fund Transfer,phish,0.9995
+codewizard@approject.com,Your Checking/Saving Account Malware Attack,phish,0.9999
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Problems with the new super(),legit,0.0001
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-Dev] generated NEWS files,legit,0.0
+hoauf@python.org,Re: [Python-3000] Removal of os.path.walk,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Implementing % formatting in terms of str.format(),legit,0.0009
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-3000] test_profile failing,legit,0.0
+hoauf@python.org,Re: [Python-3000] Should int() and float() accept bytes?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] [Python-3000-checkins] r61155 -	python/branches/py3k/Lib/test/,legit,0.0
+hoauf@python.org,Re: [Python-3000] The case for unbound methods?,legit,0.0006
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0008
+hoauf@python.org,Re: [Python-3000] Are bytes object really immutable?,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Change in priority fields,legit,0.0
+hoauf@python.org,Re: [Python-3000] Making 2to3 installable,legit,0.0
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-3000] Reminder: last alphas next Wednesday 07-May-2008,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Warn about mktemp once again?,legit,0.0001
+hoauf@python.org,[Python-Dev] Python 3.0a1 released!,legit,0.0004
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-Dev] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0
+hoauf@python.org,Re: [Python-3000] what do I use in place of reduce?,legit,0.0006
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Python-ideas] new super redux (better late than	never?),legit,0.0
+hoauf@python.org,Re: [Python-3000] from .foo import *,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0001
+hoauf@python.org,Re: [Python-3000] keeping __future__ imports [was: Re:	[Python-3000-checkins] r6,legit,0.0
+hoauf@python.org,Re: [Python-3000] should Python 3's executable install as 'python'?,legit,0.0
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Module properties for C modules,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Method to populate tp_* slots via getattr()?,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0003
+hoauf@python.org,Re: [Python-3000] Removal of os.path.walk,legit,0.0003
+hoauf@python.org,[Python-Dev] xturtle and 3.0,legit,0.0
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] No __bases__ in dir(),legit,0.0001
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Distutils] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,Re: [Python-3000] Assert syntax change...,legit,0.0003
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-Dev] very bad network performance,legit,0.0
+hoauf@python.org,Re: [Python-Dev] A smarter shutil.copytree ?,legit,0.0
+hoauf@python.org,Re: [Python-3000] python-safethread project status,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Module properties for C modules,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Making 2to3 installable,legit,0.0
+hoauf@python.org,[Python-3000] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-3000] Equality of range objects,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Removal of os.path.walk,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Using *a for packing in lists and other places,legit,0.001
+hoauf@python.org,Re: [Python-3000] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-3000] Recursive str,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] _abcoll Callable bug,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] No __bases__ in dir(),legit,0.0002
+hoauf@python.org,Re: [Python-3000] [Python-Dev] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Buildbots for trunk are all red,legit,0.0
+hoauf@python.org,Re: [Python-Dev] adding json to stdlib (was: Re: PEP 361: Python	2.6/3.0 release,legit,0.0
+hoauf@python.org,[Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0001
+hoauf@python.org,Re: [Python-3000] Implementing % formatting in terms of str.format(),legit,0.0005
+hoauf@python.org,Re: [Python-Dev] string representation of range in 3.0,legit,0.0003
+hoauf@python.org,"Re: [Python-3000] PEP: Cleaning out sys and the ""interpreter"" module",legit,0.0
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0
+hoauf@python.org,Re: [Python-3000] Recursive str,legit,0.0006
+hoauf@python.org,Re: [Python-3000] [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,[Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-3000] PEP 3102 question,legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-Dev] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Warn about mktemp once again?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Recursive str,legit,0.0003
+hoauf@python.org,[Python-3000] Fwd: [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-3000] raw strings and \\u,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] unittest's redundant assertions: asserts vs.	failIf/Unlesses,legit,0.0
+hoauf@python.org,Re: [Python-3000] PEP 3108 - stdlib reorg/cleanup,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Buildbots for trunk are all red,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0
+hoauf@python.org,Re: [Python-3000] IO __all__,legit,0.0003
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0003
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-3000] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-3000] Spooky behavior of dict.items() and friends,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Should int() and float() accept bytes?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Displaying strings containing unicode escapes at	the interacti,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] [OT] Python mentioned on OOPSLA 2008 postcard,legit,0.0
+hoauf@python.org,[Python-3000] xturtle and 3.0,legit,0.0
+hoauf@python.org,"Re: [Python-3000] PEP: Cleaning out sys and the ""interpreter"" module",legit,0.0
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Pretty-printing 2to3 Nodes,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] string representation of range in 3.0,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Recursive str,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0
+hoauf@python.org,Re: [Python-3000] Recursive str,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] Reminder: last alphas next Wednesday 07-May-2008,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0002
+hoauf@python.org,Re: [Python-3000] os.popen versus subprocess.Popen,legit,0.0
+hoauf@python.org,Re: [Python-Dev] xmlrpclib and dates before 1900,legit,0.0
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0003
+hoauf@python.org,Re: [Python-Dev] C-API status of Python 3?,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0001
+hoauf@python.org,Re: [Python-3000] Spooky behavior of dict.items() and friends,legit,0.0
+hoauf@python.org,Re: [Python-3000] end scope of iteration variables after loop,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Encoding detection in the standard library?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,"Re: [Python-3000] PEP: Cleaning out sys and the ""interpreter"" module",legit,0.0
+hoauf@python.org,Re: [Python-Dev] Warn about mktemp once again?,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] Change in priority fields,legit,0.0
+hoauf@python.org,Re: [Python-3000] Removal of os.path.walk,legit,0.0003
+hoauf@python.org,"Re: [Python-3000] PEP: Cleaning out sys and the ""interpreter"" module",legit,0.0
+hoauf@python.org,Re: [Python-3000] properties on IOBase,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0001
+hoauf@python.org,Re: [Python-3000] PEP 370 (was Re: [Python-Dev] Reminder: last	alphas next Wedne,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Distutils] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,Re: [Python-Dev] thoughts on having EOFError inherit from	EnvironmentError?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0003
+hoauf@python.org,Re: [Python-3000] zlib.crc32 - signed or unsigned?,legit,0.0003
+hoauf@python.org,Re: [Python-3000] Using *a for packing in lists and other places,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0001
+hoauf@python.org,Re: [Python-3000] I/O stuff,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] PEP 3127 (Integer Literal Support and Syntax): %o	and %b,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-3000] Equality of range objects,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] __eq__ vs hash,legit,0.0
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,Re: [Python-Dev] xmlrpclib and dates before 1900,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-3000] [stdlib-sig] PEP 3108 - stdlib reorg/cleanup,legit,0.0
+hoauf@python.org,Re: [Python-3000] Spooky behavior of dict.items() and friends,legit,0.0
+hoauf@python.org,Re: [Python-3000] binascii.crc32 vs zlib.crc32,legit,0.0
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0002
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0005
+hoauf@python.org,Re: [Python-3000] [Python-Dev] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Warn about mktemp once again?,legit,0.0
+hoauf@python.org,Re: [Python-Dev] __eq__ vs hash,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Distutils] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,"Re: [Python-3000] Enough with the u""string"" already!",legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Proposed unittest changes,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Displaying strings containing unicode escapes at	the interacti,legit,0.0
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0003
+hoauf@python.org,Re: [Python-Dev] platform management,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] string representation of range in 3.0,legit,0.0001
+hoauf@python.org,Re: [Python-3000] os.popen versus subprocess.Popen,legit,0.0
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0003
+hoauf@python.org,Re: [Python-Dev] string representation of range in 3.0,legit,0.0001
+hoauf@python.org,Re: [Python-3000] [Python-Dev] Invitation to try out open source	code review too,legit,0.0005
+hoauf@python.org,Re: [Python-3000] readinto annotation,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Problems with the new super(),legit,0.0005
+hoauf@python.org,Re: [Python-Dev] xmlrpclib and dates before 1900,legit,0.0
+hoauf@python.org,Re: [Python-Dev] cStringIO buffer interface,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,Re: [Python-3000] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,[Python-3000] test_profile failing,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Using range(),legit,0.0005
+hoauf@python.org,Re: [Python-3000] lambda,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Code signing of Windows .msi/.dll/.exe's for 2.6/3.0,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,[Python-Dev] 3rd party developers: don't change your APIs when	porting to Py3k!,legit,0.0
+hoauf@python.org,Re: [Python-3000] properties on IOBase,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Problems with the new super(),legit,0.0003
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,Re: [Python-Dev] Reserving an arg space for Jython,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Potential overflows due to incorrect usage of	PyUnicode_AsStri,legit,0.0
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Equality of range objects,legit,0.0012
+hoauf@python.org,Re: [Python-Dev] Not backporting PEP 3115 (metaclass __prepare__),legit,0.0001
+hoauf@python.org,"Re: [Python-3000] PEP: Cleaning out sys and the ""interpreter"" module",legit,0.0
+hoauf@python.org,Re: [Python-Dev] Backport of bytearray type and io module,legit,0.0
+hoauf@python.org,Re: [Python-3000] should Python 3's executable install as 'python'?,legit,0.0
+hoauf@python.org,Re: [Python-Dev] unittest's redundant assertions: assertsvs.	failIf/Unlesses,legit,0.0
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] string representation of range in 3.0,legit,0.0
+hoauf@python.org,[Python-Dev] Special offer! Ten code reviews,legit,0.0003
+hoauf@python.org,Re: [Python-3000] PEP 3102 question,legit,0.0
+hoauf@python.org,Re: [Python-Dev] inittimezone - shouldn't it be static?,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Proposed unittest changes,legit,0.0
+hoauf@python.org,Re: [Python-3000] Recursive str,legit,0.0017
+hoauf@python.org,Re: [Python-3000] python-safethread project status,legit,0.0
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-Dev] test_support.have_unicode,legit,0.0005
+hoauf@python.org,Re: [Python-Dev] New/Old class exception pitfall,legit,0.0
+hoauf@python.org,Re: [Python-Dev] xmlrpclib and dates before 1900,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Distutils] PEP 365 (Adding the pkg_resources module),legit,0.0001
+hoauf@python.org,[Python-3000] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Module properties for C modules,legit,0.0
+hoauf@python.org,Re: [Python-3000] from .foo import *,legit,0.0
+hoauf@python.org,Re: [Python-3000] Making 2to3 installable,legit,0.0
+hoauf@python.org,Re: [Python-3000] os.popen versus subprocess.Popen,legit,0.0
+hoauf@python.org,Re: [Python-3000] should Python 3's executable install as 'python'?,legit,0.0
+hoauf@python.org,Re: [Python-Dev] thoughts on having EOFError inherit from	EnvironmentError?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Consistency of memoryview and bytes object,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Using *a for packing in lists and other places,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] Warn about mktemp once again?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0008
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 project management,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] Backport of bytearray type and io module,legit,0.0
+hoauf@python.org,Re: [Python-Dev] PEP 8: Discourage named lambdas?,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Module properties for C modules,legit,0.0002
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0001
+hoauf@python.org,Re: [Python-3000] Displaying strings containing unicode escapes,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] 2to3 and print function,legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-Dev] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0
+hoauf@python.org,Re: [Python-3000] Making 2to3 installable,legit,0.0
+hoauf@python.org,Re: [Python-3000] should Python 3's executable install as 'python'?,legit,0.0
+hoauf@python.org,Re: [Python-3000] Displaying strings containing unicode escapes at	the interacti,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Method to populate tp_* slots via getattr()?,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0
+hoauf@python.org,"Re: [Python-Dev] map, filter, zip in future_builtins",legit,0.0
+hoauf@python.org,Re: [Python-Dev] generated NEWS files,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Proposed unittest changes,legit,0.0002
+hoauf@python.org,Re: [Python-3000] test_profile failing,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0006
+hoauf@python.org,Re: [Python-Dev] thoughts on having EOFError inherit from	EnvironmentError?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] Reminder: last alphas next Wednesday 07-May-2008,legit,0.0006
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Reminder: last alphas next Wednesday	07-May-2008,legit,0.0
+hoauf@python.org,Re: [Python-3000] Types and classes,legit,0.0
+hoauf@python.org,Re: [Python-Dev] range in future_builtins?,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Pickle format machine independence,legit,0.0
+hoauf@python.org,[Python-Dev] Fwd:  2.6 and 3.0 project management,legit,0.0
+hoauf@python.org,Re: [Python-3000] Implementing % formatting in terms of str.format(),legit,0.0017
+hoauf@python.org,Re: [Python-3000] Displaying strings containing unicode escapes,legit,0.0
+hoauf@python.org,Re: [Python-Dev] unscriptable?,legit,0.0001
+hoauf@python.org,Re: [Python-3000] PEP 8 Style Guide and Python 3,legit,0.0
+hoauf@python.org,Re: [Python-Dev] thoughts on having EOFError inherit from	EnvironmentError?,legit,0.0
+hoauf@python.org,Re: [Python-3000] Hiding _abcoll from introspection (e.g. help()	and cie.),legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Change in priority fields,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Equality on method objects,legit,0.0001
+hoauf@python.org,Re: [Python-3000] r62195 - in python/trunk: Doc/c-api/file.rst	Include/fileobjec,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Should bytearray(b'a')[0] should 1-char or number?,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] difference between diff string implementations,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Python 3000: Special type for object attributes &	map keys,legit,0.0
+hoauf@python.org,Re: [Python-3000] Assert syntax change...,legit,0.001
+hoauf@python.org,"Re: [Python-Dev] Thread-safe file objects, the return",legit,0.0001
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-Dev] A smarter shutil.copytree ?,legit,0.0001
+hoauf@python.org,"Re: [Python-3000] Enough with the u""string"" already!",legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-Dev] 2.6 and 3.0 project management,legit,0.0003
+hoauf@python.org,Re: [Python-3000] Removal of os.path.walk,legit,0.0
+hoauf@python.org,Re: [Python-3000] Invitation to try out open source code review tool,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Currently adding known 2.6 showstoppers to the	tracker,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Displaying strings containing unicode escapes,legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-3000-checkins] r61682 - in	python/branches/py3k: Inclu,legit,0.0001
+hoauf@python.org,"Re: [Python-Dev] Thread-safe file objects, the return",legit,0.0001
+hoauf@python.org,[Python-Dev] Invitation to try out open source code review tool,legit,0.0
+hoauf@python.org,Re: [Python-3000] Making 2to3 installable,legit,0.0
+hoauf@python.org,Re: [Python-3000] [Python-Dev] adding json to stdlib (was: Re: PEP	361: Python 2,legit,0.0
+hoauf@python.org,Re: [Python-Dev] 2.6 and 3.0 tasks,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Python-3000] PEP 370 (was Re: Reminder: last	alphas next Wedne,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Invitation to try out open source code review tool,legit,0.0011
+hoauf@python.org,Re: [Python-Dev] very bad network performance,legit,0.0
+hoauf@python.org,Re: [Python-Dev] __eq__ vs hash,legit,0.0001
+hoauf@python.org,Re: [Python-3000] PEP 3102 question,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Equality on method objects,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] Removing callable() from the stdlib,legit,0.0001
+hoauf@python.org,Re: [Python-3000] should Python 3's executable install as 'python'?,legit,0.0
+hoauf@python.org,Re: [Python-3000] Using *a for packing in lists and other places,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] Proposed unittest changes,legit,0.0002
+hoauf@python.org,Re: [Python-3000] os.popen versus subprocess.Popen,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Complexity documentation request,legit,0.0
+hoauf@python.org,Re: [Python-Dev] [Python-3000] Invitation to try out open source	code review too,legit,0.0001
+hoauf@python.org,Re: [Python-Dev] Trove classifiers,legit,0.0
+hoauf@python.org,[Python-3000] 3rd party developers: don't change your APIs when	porting to Py3k!,legit,0.0
+hoauf@python.org,Re: [Python-Dev] Auto-Assignment,legit,0.0002
+hoauf@python.org,Re: [Python-3000] Displaying strings containing unicode escapes at	the interacti,legit,0.0
+hoauf@python.org,Re: [Python-3000] range() issues,legit,0.0002
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0001
+hoauf@python.org,Re: [Python-3000] test_profile failing,legit,0.0
+hoauf@python.org,Re: [Python-Dev] PEP 365 (Adding the pkg_resources module),legit,0.0001
+hoauf@python.org,Re: [Python-3000] [Python-Dev] 2.6 and 3.0 project management,legit,0.0

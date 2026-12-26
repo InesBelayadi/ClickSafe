@@ -1,0 +1,31 @@
+# Secrets
+.env
+credentials.json
+token.pickle
+tokens/
+frontend/public/firebase-config.js
+
+# Training data, full sender data, local database. The files the app needs are kept.
+*.pkl
+*.npy
+*.csv
+*.db
+!clicksafe-ml/models/xgb_model.pkl
+!clicksafe-ml/models/threshold.pkl
+!clicksafe-ml/data/mean_embedding.npy
+!clicksafe-ml/data/sender_history.example.csv
+
+# Generated and local
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+node_modules/
+frontend/dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+prompt.md
