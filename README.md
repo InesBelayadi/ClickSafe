@@ -143,3 +143,7 @@ Tests marked `model` use the real model and are skipped when its files are missi
 - Gmail tokens are stored unencrypted in `clicksafe-ml/tokens/`. Do not host this publicly as it is.
 - This is a student project. Plans, prices and accounts are placeholders, and no payment is taken.
 - A low score is not proof that an email is safe.
+
+## License
+
+[MIT](LICENSE)
